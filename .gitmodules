@@ -5,6 +5,9 @@
 [submodule "cfcompare"]
 	path = cfcompare
 	url = https://github.com/takuma1102/cfcompare
+[submodule "gmmcompare"]
+	path = gmmcompare
+	url = https://github.com/takuma1102/gmmcompare
 [submodule "nonabsdid"]
 	path = nonabsdid
 	url = https://github.com/takuma1102/nonabsdid
